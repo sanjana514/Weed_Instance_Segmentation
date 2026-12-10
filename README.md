@@ -1,7 +1,4 @@
 # Weed Instance Segmentation
-
-**Course:** CSE 438 – Image Processing
-
 ## Overview
 This project explores weed instance segmentation using Ultralytics YOLO segmentation models. It includes supervised training with YOLOv8n, YOLOv11n, and YOLOv12n, alongside semi-supervised approaches using Mean Teacher, FixMatch-style pseudo-labeling, and MixMatch-style training.
 
@@ -40,4 +37,5 @@ The notebooks use Ultralytics validation tools and may report precision, recall,
 - Check each notebook for its specific training parameters.
 - Never publish API keys. Revoke or rotate any exposed Roboflow key and use a private secret or environment variable instead.
 
-**Academic Project:** CSE 438 – Image Processing
+**Course:** CSE438 – Digital Image Processing
+
